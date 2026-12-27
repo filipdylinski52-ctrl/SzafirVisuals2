@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"szafir","version":"1.0.0","name":"Szafir Visuals","environment":"client",
+ "entrypoints":{"client":["pl.szafir.Szafir"]},"mixins":["szafir.mixins.json"],
+ "depends":{"minecraft":"1.21.4","fabric-api":"*"}}
