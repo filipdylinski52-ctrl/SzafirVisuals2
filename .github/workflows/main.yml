@@ -9,6 +9,8 @@ jobs:
         with: { distribution: temurin, java-version: 21 }
       - uses: gradle/actions/setup-gradle@v4
         with: { gradle-version: '8.12' }
+      - run: unzip -o SzafirVisuals*.zip -d /tmp/mod
       - run: gradle build
+        working-directory: /tmp/mod/SzafirVisuals
       - uses: actions/upload-artifact@v4
-        with: { name: SzafirVisuals, path: build/libs/*.jar }
+        with: { name: SzafirVisuals, path: /tmp/mod/SzafirVisuals/build/libs/*.jar }
